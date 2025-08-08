@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Typing Speed Test</h1>
+
+    <div class="theme-toggle">
+      <label>
+        <input type="checkbox" id="toggle-theme" />
+        <span>🌗 Toggle Theme</span>
+      </label>
+    </div>
+
+    <div id="test-sentence" class="test-sentence">
+      <!-- Sentence will be injected here -->
+    </div>
+
+    <textarea
+      id="input-area"
+      class="input-area"
+      placeholder="Start typing here..."
+      rows="5"
+    ></textarea>
+
+    <div class="results">
+      <p>⏱ Time: <span id="timer">0</span> s</p>
+      <p>📈 WPM: <span id="wpm">0</span></p>
+      <p>🎯 Accuracy: <span id="accuracy">0</span>%</p>
+      <p>❌ Errors: <span id="errors">0</span></p>
+    </div>
+
+    <button id="reset-btn">🔄 Reset</button>
+    <button id="stop-btn">⏹ Stop</button>
+  </div>
+
+  <script src="script.js"></script>
+  <footer><p>By Borisrael</p></footer>
+</body>
+</html>
